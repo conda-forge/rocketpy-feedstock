@@ -1,13 +1,13 @@
 {% set name = "rocketpy" %}
-{% set version = "1.13.0" %}
+{% set version = "1.14.0" %}
 
 package:
   name: rocketpy
   version: {{ version }}
 
 source:
-  url: https://pypi.org/packages/source/{{ name[0] }}/{{ name }}/{{ name }}-{{ version }}.tar.gz
-  sha256: abab0005ca1ea839107a14be7ca59cfb07ab6382f2ee1eddcdaa6ada48ce121e
+  url: https://files.pythonhosted.org/packages/source/{{ name[0] }}/{{ name }}/{{ name }}-{{ version }}.tar.gz
+  sha256: 1c479b5d7691a626fb337811efc9926c266fd46b9c68b4c8fb0e41901cbf1e26
 
 build:
   number: 0
